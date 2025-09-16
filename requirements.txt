@@ -1,0 +1,7 @@
+pytest
+pytest-cov
+pandas
+plotly
+pyodbc
+dash
+dash-bootstrap-components
